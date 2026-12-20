@@ -19,7 +19,7 @@ PanelWindow {
         rightPill.implicitHeight
     ) + 8
 
-    WlrLayershell.keyboardFocus: clockContainer && clockContainer.currentIndex === 3
+    WlrLayershell.keyboardFocus: clockContainer && clockContainer.needsKeyboard
         ? WlrKeyboardFocus.Exclusive
         : WlrKeyboardFocus.None
 

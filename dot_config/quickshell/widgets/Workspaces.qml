@@ -3,7 +3,7 @@ import QtQuick
 import "../theme" as Theme
 
 Repeater {
-    model: 9
+    model: 10
 
     delegate: Rectangle {
         id: wsDelegate

@@ -1,6 +1,13 @@
 
 if not type -q brew
     eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
+    fish_add_path --move /usr/bin
+end
+
+fish_add_path --move /usr/bim
+
+if test -f ~/.config/fish/secrets.fish
+    source ~/.config/fish/secrets.fish
 end
 
 if status is-interactive
