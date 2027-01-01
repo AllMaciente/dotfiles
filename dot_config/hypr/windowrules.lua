@@ -43,4 +43,5 @@ hl.window_rule({
     name = "float-alacritty",
     match = { class = "^Alacritty$" },
     float = true,
+    size = { 1242, 712 },
 })
