@@ -22,3 +22,25 @@ hl.on("window.update_state", function(win, changes)
         center_if_floating(win)
     end
 end)
+
+-- ── Apps que abrem em modo flutuante ────────
+-- Nimbra inteiro (todas as janelas do app)
+hl.window_rule({
+    name = "float-nimbra",
+    match = { class = "^com\\.riangle\\.nimbra$" },
+    float = true,
+})
+
+-- Só a janelinha de link do Zen ("Mini Zen"), sem afetar o navegador principal
+hl.window_rule({
+    name = "float-zen-mini",
+    match = { class = "^zen$", initial_title = "^Mini Zen$" },
+    float = true,
+})
+
+-- Terminal (Alacritty)
+hl.window_rule({
+    name = "float-alacritty",
+    match = { class = "^Alacritty$" },
+    float = true,
+})
