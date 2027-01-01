@@ -13,7 +13,7 @@ vim.opt.expandtab = true
 vim.opt.smartindent = true
 vim.opt.cursorline = true
 vim.opt.scrolloff = 5
-
+vim.opt.clipboard = "unnamedplus"
 
 local map = vim.api.nvim_set_keymap
 local opts = { noremap = true, silent = true }
