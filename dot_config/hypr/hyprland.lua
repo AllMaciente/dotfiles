@@ -1,6 +1,8 @@
 require("autostart")
 require("keybinds")
 require("celular-touchpad")
+require("scrolling")
+require("windowrules")
 
 -- ── Monitors ──────────────────────────────
 hl.monitor({ output = "", mode = "preferred", position = "auto", scale = "auto" })
@@ -8,6 +10,7 @@ hl.monitor({ output = "", mode = "preferred", position = "auto", scale = "auto" 
 -- ── General Config ────────────────────────
 hl.config({
   general = {
+    layout = "scrolling",
     border_size = 1,
     gaps_out = 10,
     gaps_in = 3,
