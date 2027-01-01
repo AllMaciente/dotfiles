@@ -52,3 +52,10 @@ hl.window_rule({
     match = { class = "^dev\\.txchen\\.govault$" },
     float = true,
 })
+
+-- Ente Auth
+hl.window_rule({
+    name = "float-ente-auth",
+    match = { class = "^io\\.ente\\.auth$" },
+    float = true,
+})
