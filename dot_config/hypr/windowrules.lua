@@ -45,3 +45,10 @@ hl.window_rule({
     float = true,
     size = { 1242, 712 },
 })
+
+-- GoVault
+hl.window_rule({
+    name = "float-govault",
+    match = { class = "^dev\\.txchen\\.govault$" },
+    float = true,
+})
